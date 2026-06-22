@@ -158,9 +158,9 @@ namespace iTrace_Core
 
     public class TobiiInteractionGazeData : GazeData
     {
-        public TobiiInteractionGazeData(double x, double y, long timestamp) : base()
+        public TobiiInteractionGazeData(double x, double y, double timestamp) : base()
         {
-            TrackerTime = timestamp;
+            TrackerTime = Convert.ToInt64(timestamp);
 
             if (double.IsNaN(x) || double.IsInfinity(x) || double.IsNaN(y) || double.IsInfinity(y))
             {
